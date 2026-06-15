@@ -1,0 +1,45 @@
+@DocumentService_HostAddress = https://localhost:7073
+
+### Создать заявку сотрудника
+POST {{DocumentService_HostAddress}}/api/requests
+Content-Type: application/
+{
+  "employeeId": "emp-002",
+  "employeeFullName": "Петров Петр Петрович",
+  "certificateType": "AverageEarnings",
+  "copiesCount": 5,
+  "comment": "Надо"
+}
+
+### Получить мои заявки
+GET {{DocumentService_HostAddress}}/api/requests/my?employeeId=emp-002
+
+### Получить все заявки бухгалтера
+GET {{DocumentService_HostAddress}}/api/accounting/requests
+
+### Получить только новые заявки
+GET {{DocumentService_HostAddress}}/api/accounting/requests?status=New
+
+### Получить заявки в работе
+GET {{DocumentService_HostAddress}}/api/accounting/requests?status=InProgress
+
+### Получить завершённые заявки
+GET {{DocumentService_HostAddress}}/api/accounting/requests?status=Completed
+
+### Получить отклонённые заявки
+GET {{DocumentService_HostAddress}}/api/accounting/requests?status=Rejected
+
+### Получить отменённые заявки
+GET {{DocumentService_HostAddress}}/api/accounting/requests?status=Cancelled
+
+### Получить заявку по ИД
+GET {{DocumentService_HostAddress}}/api/accounting/requests/00e56bfd-2799-44fa-8ccc-5754648e8dba
+
+### Изменить статус заявки
+PATCH {{DocumentService_HostAddress}}/api/accounting/requests/faa331d4-ebee-41d4-af6d-2a526d5623f4/status
+Content-Type: application/
+{
+  "newStatus": "Cancelled",
+  "changeBy": "accountant-001",
+  "comment": "Закрыто"
+}

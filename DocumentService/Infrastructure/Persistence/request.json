@@ -1,0 +1,64 @@
+[
+  {
+    "id": "00e56bfd-2799-44fa-8ccc-5754648e8dba",
+    "employeeId": "emp-001",
+    "employeeFullName": "Арзамасцев Алексей Викторович",
+    "certificateType": "TwoNdfl",
+    "customCertificateName": null,
+    "copiesCount": 1,
+    "status": "Completed",
+    "comment": "Для банка",
+    "createAt": "2026-06-15T12:30:08.6442613Z",
+    "updateAt": "2026-06-15T12:53:19.1968925Z",
+    "history": [
+      {
+        "from": "New",
+        "to": "InProgress",
+        "changeBy": "accountant-001",
+        "changeAt": "2026-06-15T12:44:08.3896116Z",
+        "comment": "В работе"
+      },
+      {
+        "from": "InProgress",
+        "to": "Completed",
+        "changeBy": "accountant-001",
+        "changeAt": "2026-06-15T12:53:19.1968925Z",
+        "comment": "Выполнено"
+      }
+    ]
+  },
+  {
+    "id": "de7befc7-6f78-4832-913d-d18a2ef1feee",
+    "employeeId": "emp-002",
+    "employeeFullName": "Петров Петр Петрович",
+    "certificateType": "TwoNdfl",
+    "customCertificateName": null,
+    "copiesCount": 2,
+    "status": "New",
+    "comment": "Для Сбербанка",
+    "createAt": "2026-06-15T12:57:20.8170247Z",
+    "updateAt": "2026-06-15T12:57:20.8170247Z",
+    "history": []
+  },
+  {
+    "id": "faa331d4-ebee-41d4-af6d-2a526d5623f4",
+    "employeeId": "emp-002",
+    "employeeFullName": "Петров Петр Петрович",
+    "certificateType": "AverageEarnings",
+    "customCertificateName": null,
+    "copiesCount": 5,
+    "status": "Cancelled",
+    "comment": "Надо",
+    "createAt": "2026-06-15T12:58:24.8927377Z",
+    "updateAt": "2026-06-15T13:01:07.6930695Z",
+    "history": [
+      {
+        "from": "New",
+        "to": "Cancelled",
+        "changeBy": "accountant-001",
+        "changeAt": "2026-06-15T13:01:07.6930695Z",
+        "comment": "Закрыто"
+      }
+    ]
+  }
+]
